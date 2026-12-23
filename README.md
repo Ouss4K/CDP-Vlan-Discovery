@@ -19,9 +19,9 @@ Ever wondered which switch port your cable ends up in? This little script listen
 ## Usage
 
 ```bash
-bash cdp-info.sh              # pick an adapter from the menu
-bash cdp-info.sh eth0         # use a specific adapter
-bash cdp-info.sh eth0 3       # wait for 3 CDP packets
+bash vlan.sh              # pick an adapter from the menu
+bash vlan.sh eth0         # use a specific adapter
+bash vlan.sh eth0 3       # wait for 3 CDP packets
 ```
 
 Be patient: switches usually send CDP every 60 seconds.
